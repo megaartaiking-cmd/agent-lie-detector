@@ -50,13 +50,16 @@ move of 25%+. Markers are at least one second apart; quiet stretches
 of 0.4 s or more are listed separately. Full method:
 [references/measurements.md](references/measurements.md).
 
-## Use it as an agent skill
+## Universal — every AI agent
 
-Copy this folder into your agent's skills directory (or point it at
-[SKILL.md](SKILL.md)). The skill instructs the agent to run the
-analyzer, quote the words around each marker when a transcript is
-available, describe only what changed, and never call a person a liar
-from meter readings.
+Works with Claude, Codex, ChatGPT, Cursor, Hermes, OpenClaw, Gemini,
+Copilot, or no agent at all. Install routes: [docs/INSTALL.md](docs/INSTALL.md).
+No Python / no FFmpeg / transcript-only fallbacks:
+[docs/capabilities.md](docs/capabilities.md). One-file version for any
+chat: [agent-lie-detector-one-file.md](agent-lie-detector-one-file.md).
+Agent instructions: [AGENTS.md](AGENTS.md) + [SKILL.md](SKILL.md).
+Playbooks: [interview](playbooks/interview.md),
+[meeting](playbooks/meeting.md), [video-edit](playbooks/video-edit.md).
 
 ## Limits
 
