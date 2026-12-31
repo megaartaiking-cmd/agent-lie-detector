@@ -1,0 +1,8 @@
+{
+  "name": "agent-lie-detector",
+  "version": "1.1.0",
+  "description": "Face and voice change markers for any AI agent. Pauses, volume jumps, pitch moves, head shifts with timestamps to replay. Not lie detection.",
+  "author": {"name": "Dan (megaartaiking-cmd)"},
+  "license": "MIT",
+  "skills": ["./"]
+}
