@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Lie Detector"
+  short_description: "Face/voice change markers with timestamps — not lie detection"
+  default_prompt: "Use Agent Lie Detector to review this clip: mark pauses and face/voice changes with timestamps, quote the words around each marker, and never judge credibility from readings."
