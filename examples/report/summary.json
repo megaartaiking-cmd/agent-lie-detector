@@ -1,0 +1,40 @@
+{
+  "duration_seconds": 4.0,
+  "windows": 40,
+  "step_seconds": 0.1,
+  "peak_dbfs": -6.11,
+  "pitch_coverage": 0.625,
+  "face_coverage": 0.975,
+  "quiet_threshold_dbfs": -31.11,
+  "quiet_intervals": [
+    {
+      "start": 0.0,
+      "end": 0.5,
+      "duration": 0.5
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "duration": 1.0
+    }
+  ],
+  "markers": [
+    {
+      "t": 0.5,
+      "score": 25.0,
+      "reasons": [
+        "volume rose 80.5 dB"
+      ]
+    },
+    {
+      "t": 2.5,
+      "score": 44.63,
+      "reasons": [
+        "volume rose 13.4 dB",
+        "face region changed 26.2 gray levels",
+        "pitch moved 140\u2192190 Hz"
+      ]
+    }
+  ],
+  "note": "Change markers only. This tool does not detect lies; replay each moment and check claims against evidence."
+}
